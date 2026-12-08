@@ -1,0 +1,10 @@
+# Configuración local con credenciales: NUNCA se sube
+.env
+
+# Archivos del editor y del sistema
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Registros
+*.log
