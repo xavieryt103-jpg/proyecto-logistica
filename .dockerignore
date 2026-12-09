@@ -1,0 +1,8 @@
+.git
+.gitignore
+.vscode
+.env
+.env.example
+*.log
+README.md
+database
